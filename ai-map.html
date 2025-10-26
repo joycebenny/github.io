@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>AI 時代的挑戰與機遇 (簡立峰觀點) - 思維導圖</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #ffffff;
+      color: #0f172a;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    }
+    header {
+      padding: 16px 20px;
+      border-bottom: 1px solid rgba(0,0,0,0.08);
+      font-size: 15px;
+      line-height: 1.5;
+      color: #475569;
+      background-color: #f8fafc;
+    }
+    header strong {
+      color: #0f172a;
+      font-weight: 600;
+      font-size: 16px;
+    }
+    #mindmap {
+      width: 100vw;
+      height: calc(100vh - 60px);
+    }
+    .mm-toolbar {
+      display: none;
+    }
+  </style>
+
+  <script src="https://cdn.jsdelivr.net/npm/markmap-autoloader@0.17.2"></script>
+</head>
+<body>
+  <header>
+    <strong>AI 時代的挑戰與機遇（簡立峰觀點）</strong><br/>
+    互動導圖，可縮放、拖曳、點節點展開/收合
+  </header>
+
+  <svg id="mindmap"></svg>
+
+  <script id="mindmap-data" type="text/plain">
+# AI 時代的挑戰與機遇 (簡立峰觀點)
+## AI 對知識工作的影響 (1:99)
+### 及格標準提高
+- 從 60 分到 80 分
+- AI 能提供比人更好的答案
+### 階級分化/超級人類
+- AI 製造超級人類
+- 1% 的人擁有 99% 財富 (趨勢)
+- 企業實力遠大於國家 (新 G7/G1)
+### 初階知識型工作受影響 (律師、會計師、作者、設計)
+### 工作淘汰與創造
+### AI 創造更多工作 (整體增長)
+### 大腦外包風險
+- 過度依賴 AI，人類大腦外包
+- 失去創作/演練過程的價值
+- 資深工程師經驗優勢暫時存在
+### 失落的一代
+- 即將進入職場的學生 (無 AI 釣魚竿)
+- 類似文革後十年無法唸書的群體
+
+## AI 發展的五個階段
+### 階段 1: 聊天 (Chat)
+### 階段 2: 推理 (Question & Answer)
+### 階段 3: 代理 (Agent)
+- 完成任務 (如購買車票)
+- 研究代理 (Deep Research)
+- 需要 100% 準確性 (難度高)
+### 階段 4: 創新
+- AlphaFold (蛋白質結構，化學獎)
+- AlphaProof (數學證明題)
+- AlphaDev (解決人類未知問題，如矩陣相乘優化)
+### 階段 5: 組織管理者/決策級
+- 通用 AI (AGI) / 超級智能
+- 影響國與國的決策能力
+- 類似核子武器的發展競賽
+
+## AI 限制/弱點
+- 不擅長身體體驗 (眼耳鼻舌身)
+- 缺乏物理知識 (如斜坡會滾)
+- 無法修水電 (實體操作/手靈巧)
+- 非閱讀型、經驗性的知識無法習得
+
+## 善於語言構成的知識 (閱讀型)
+
+## 能創造人類未知的知識
+
+## AI 的限制與優勢
+
+## AI 優勢/能力
+
+## 學習速度快 (自我合成知識 Synthetic Knowledge)
+
+## 程式設計能力世界第一
+
+## AI 發展的根本限制
+- 極度耗電 (一個資料中心 = 250萬戶用電)
+- 算力 / 晶片
+- 數據 (集中在美中兩國)
+- AI 不開放成為國家級挑戰
+
+## 個人應對與能力提升
+### 個人要求標準提高
+- 80 分才及格
+- 學會使用 AI 縮短學習時間
+### 問問題的能力
+- 時代要求：用問題解決問題
+- 提供足夠的背景與引導
+- 問 AI 如何問好問題
+### 所需人才結構 (π型)
+- 廣度比深度重要 (廣度可問 AI)
+- π (兩條腿) = 具備多專長
+- 一條龍能力 (懂規格/設計/測試)
+### 新時代教育重點
+- 軟實力 (識辨、同理心、領導力)
+- 群育強化 (團體活動)
+- 訓練孩子用 AI (而非自己解題)
+
+## 台灣 AI 產業發展與未來
+### 領先企業範例
+#### 聯發科 (IC 設計)
+- AI 協助 IC 設計管理與分析
+- 投入最多，掌握最好
+#### 台積電 (半導體生產)
+- 軟體定義半導體生產 (SDSF)
+- 遠距管理提高良率 (國外擴廠優勢)
+
+### 出版業的未來
+- 活的 AI 書 (Live Book)
+- 內容每天自動更新
+
+### 組織轉變
+- Human and AI Team Up (人機協作)
+- 一人企業 / 中小企競爭力提升
+  </script>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      const { markmap } = window;
+      const { Transformer } = markmap;
+      const transformer = new Transformer();
+
+      const markdown = document.getElementById('mindmap-data').textContent.trim();
+      const { root } = transformer.transform(markdown);
+
+      const svgEl = document.getElementById('mindmap');
+      const mm = markmap.Markmap.create(svgEl, {
+        autoFit: true,
+        paddingX: 20,
+        initialExpandLevel: 2
+      }, root);
+
+      window.addEventListener('resize', () => {
+        mm.fit();
+      });
+    });
+  </script>
+</body>
+</html>
